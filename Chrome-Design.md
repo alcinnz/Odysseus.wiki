@@ -22,4 +22,6 @@ This is a model UI which hides when we interact with the WebView to make it clea
 
 The download bar, used to show files that have been downloaded or are downloading, is used over a dialog or popover-based UI for it's visual simplicity. As is the way I depict download progress in the button's background. 
 
-Beyond that the information displayed by the download buttons is deemed to be useful. The filename, filetype icon, and filesize tells users what is being downloaded. The estimated time gives some idea of when it'll be downloaded. 
+Beyond that the information displayed by the download buttons is deemed to be useful. The filename, filetype icon, and filesize tells users what is being downloaded. The estimated time gives some idea of when it'll be downloaded. The files are automatically opened as downloading a file is a good indication you want to see it. 
+
+These download buttons have a menu whereby users can correct the defaults. 
