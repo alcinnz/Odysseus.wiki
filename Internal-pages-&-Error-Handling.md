@@ -1,3 +1,3 @@
 The design of the various pages is documented within data/pages directory. 
 
-What isn't documented there is that when WebKit fails to show a URI or a MIMEtype, Oddysseus hands it off to another application. Unique to Oddysseus it will even try and get other applications to stream content off the Web, before falling back to downloading it before opening it.
+What isn't documented there is that when WebKit fails to show a URI or a MIMEtype (or it's a video), Oddysseus hands it off to another application. Unique to Oddysseus it will even try and get other applications to stream content off the Web, before falling back to downloading it before opening it. This avoids cluttering the Downloads folder, gets the user start enjoying the content quicker (especially for videos), and reduces visual noise. 
