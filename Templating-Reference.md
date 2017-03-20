@@ -75,3 +75,23 @@ Outputs the contained text until `{% endverbatim %}` without evaluating any temp
 
 Evaluates the contained template using the given additional variables. 
 
+# Filters
+
+Where not documented, these should be self-describing. If they're not, please document them here.
+
+## |add
+## |capfirst
+## |cut
+## |date
+## |default
+## |escape
+## |filesize
+## |first
+## |force-escape
+## |join
+## |last
+## |length
+## |lengthis
+## |lower
+## |safe
+## |title
