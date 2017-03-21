@@ -18,4 +18,4 @@ When you open a new tab you probably want to go someplace. As such I'll render y
 
 Furthermore if I need to [get you started](https://elementary.io/docs/human-interface-guidelines#welcome-screen), I'll place some (unpaid for) suggestions in place of places you've visited. 
 
-Hovering over an item will give you controls to keep it on the screen or never show it again. Additionally users will be able to rearrange pinned pages using the left & right arrow keys or drag & drop. 
+Hovering over an item will give you controls to keep it on the screen or never show it again. Additionally users will be able to rearrange pinned pages using the left & right arrow keys or [drag & drop](https://github.com/RubaXa/Sortable/blob/master/Sortable.js). 
