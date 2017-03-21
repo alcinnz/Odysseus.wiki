@@ -6,7 +6,7 @@ The way I'd correct that is by 1) supporting multiple search engines in the Oddy
 
 ## Multi-search
 
-Users could register any OpenSearch compatible service by clicking a magnifying glass icon in the addressbar (fills in glassy blue once installed).
+Users could register any [OpenSearch](http://www.opensearch.org/Home) compatible service by clicking a magnifying glass icon in the addressbar (fills in glassy blue once installed).
 
 Following that anything entered into the addressbar that isn't obviously a webaddress will be sent to those services (unless untagged with "autocomplete"). Hitting one of these autocompletions will then merge the results from all your search engines into one page (unless you select one from the autocompletion menu).
 
