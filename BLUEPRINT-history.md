@@ -17,3 +17,5 @@ Pages you've visited before will be fed into the autocompletion.
 When you open a new tab you probably want to go someplace. As such I'll render your most visited (and pinned) pages into a centered grid in that new tab. 
 
 Furthermore if I need to [get you started](https://elementary.io/docs/human-interface-guidelines#welcome-screen), I'll place some (unpaid for) suggestions in place of places you've visited. 
+
+Hovering over an item will give you controls to keep it on the screen or never show it again. Additionally users will be able to rearrange pinned pages using the left & right arrow keys or drag & drop. 
