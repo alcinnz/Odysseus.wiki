@@ -32,8 +32,8 @@ Additionally if we add bookmark sharing, we may want to add UI to share subsecti
 
 ### Implementation
 
-This service would be split into a wiki section for soliciting and harvesting (OpenSearch) data, and a seperate DAT service to perform the query. Our OpenSearch support would have to be extended to support querying suggestions from static DAT pages but otherwise we wouldn't need to special case. The use of DAT ensures maximum privacy, as normal use of the site doesn't even involve telling anyone in particular what you're looking at (and at that only giving out pieces of the puzzle to different people). 
+This service would be split into a wiki section for soliciting and harvesting (OpenSearch) data, and a seperate DAT service to perform the query. Our OpenSearch support would have to be extended to support querying suggestions from static [DAT](https://datproject.org/) pages but otherwise we wouldn't need to special case. The use of DAT ensures maximum privacy, as normal use of the site doesn't even involve telling anyone in particular what you're looking at (and at that only giving out pieces of the puzzle to different people). 
 
-To create the UI there's already a D3 plugin that implements the intriguing look we can borrow for the service, leaving the trick being to integrate that with a static DAT database. This database could, say, be implemented as a tree labelled by bloomfilters which scale as you get closer to the leaves. At that point the trick would be maintaining a good balance. 
+To create the UI there's already a [D3 plugin](https://github.com/jasondavies/d3-cloud) that implements the intriguing look we can borrow for the service, leaving the trick being to integrate that with a static DAT database. This database could, say, be implemented as a tree labelled by bloomfilters which scale as you get closer to the leaves. At that point the trick would be maintaining a good balance. 
 
 Technologies like DAT and IPFS also make good services for sharing bookmarks and capturing permalinks without Oddysseus needing to setup a server for them to use. 
