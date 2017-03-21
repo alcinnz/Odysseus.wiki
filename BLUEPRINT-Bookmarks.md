@@ -14,7 +14,7 @@ This brings up a page showing a grid of labelled screenshots (as images are reco
 
 ## Vocabularies
 
-To allow pages to specify their own tags, and (should we later support it) bookmark sharing, Oddysseus will support installing vocabularies by utilizing the SKOS standard. These will be represented using a tag icon and their terms will come up in autocompletion for bookmark editing.
+To allow pages to specify their own tags, and (should we later support it) bookmark sharing, Oddysseus will support installing vocabularies by utilizing the [SKOS](https://www.w3.org/2004/02/skos/) standard. These will be represented using a tag icon and their terms will come up in autocompletion for bookmark editing.
 
 Interestingly SKOS is more sophisticated than this UI requires and specifies ways of specifying equivalences between terms, that I should apply to bookmarked pages and will be useful for allowing users to switch between vocabularies without loosing their organization.
 
