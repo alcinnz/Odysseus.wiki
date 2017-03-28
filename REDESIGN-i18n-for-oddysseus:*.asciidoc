@@ -19,6 +19,8 @@ The translation catalog would be a template file which uses a custom tag "{% msg
 
 ## Editting
 
-Should we want to improve the experience for translators, I could either setup my own POOTLE server that understands my file formats (as no webservice would), add additional stages to importing and exporting the translation from that service, or find another way to solicit contributions. The first option could get expensive (unless I'm already using the server to experiment with other stuff), the second likely won't get done regularly enough even when automated. As for the latter Syncthing looks like the most suited technology as it allows registered others to edit my files without adding load to a central server. However it would still benefit hugely from that central server as that would ensure smoother registration and greater reliability. 
+Allowing multi-lingual contributors to suggest better translations is where this redesign gets worse (I wouldn't let this hold up the refactor though as I care more about the end users who should experience greater speed and fewer crashes). Here I need to embrace the strengths of what's been described above while avoiding the weaknesses. 
 
-Ideally I could use WebRTC to avoid requiring an installation of software, but WebKit's slow to implement it. However all that I've discussed in this section takes a bit of effort I'd rather put elsewhere. 
+Those strengths are mainly two things: parsing translations/templates and evaluating them to output rich text forms. Using these I could expose the localization data to templates and output a form where users can enter improved translations. I might even want to add some JavaScript sometime to render the syntactic elements for those who don't know what they mean. 
+
+This page can then submit the translations to a template that renders a translation file back out alongside a mechanism to contribute back to Oddysseus. Here I would prefer them to use GitHub (which they may have to sign up to), so I could write JavaScript to fork login, fork Oddysseus, edit the file, and issue a pull request. 
