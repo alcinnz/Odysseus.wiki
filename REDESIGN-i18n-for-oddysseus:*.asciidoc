@@ -1,0 +1,18 @@
+The current i18n architecture has some theoretical performance problems which have practically manifested themselves as SEGFAULTs. 
+
+As I see it we have two problems with our use of gettext:
+
+1. Gettext expects a string whereas we'd prefer to use pass a GLib.Bytes. The conversion requires an extraneous memory allocation. 
+2. We have to reparse plural translations upon each execution of the template.
+
+Both of these problems can be solved quite easily by reusing the existing parsing infrastructure we already have to parse a custom translation format. The problem ofcourse is developing the supporting tools to extract the strings, merge them into translation files, and edit those translation files. But then again I already had to implement a tool to extract strings into a PO file, and I can go for a bit without having a nice editting UI.
+
+## Tools
+
+To develop the tools I'd want to create a python module that aids scanning for the next tag of a certain type, while using Django's regex to increase reliability. Maybe I'd even put my walk abstraction in that module.
+
+With this it would be trivial to extract the content of marked strings into our equivalent of a POT file via a dict(). And it would be trivial to parse these files into dict()s and output the entries for our equivalent of our PO for each key of our POT equivalent. This latter script could then possibly output it's remaining keys to a .unused file, incase those strings are used again latter. 
+
+## String translation
+
+The translation catalog would be a template file which uses a custom tag "{% msg source-link %}". Lookups would then lazily scan the file, caching translations in a map as it goes. This means two things: 1) the keys are already stored as Bytes and 2) the values are already parsed as templates, thereby making things even faster then they would already be. 
