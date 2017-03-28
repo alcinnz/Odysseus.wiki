@@ -16,3 +16,9 @@ With this it would be trivial to extract the content of marked strings into our 
 ## String translation
 
 The translation catalog would be a template file which uses a custom tag "{% msg source-link %}". Lookups would then lazily scan the file, caching translations in a map as it goes. This means two things: 1) the keys are already stored as Bytes and 2) the values are already parsed as templates, thereby making things even faster then they would already be. 
+
+## Editting
+
+Should we want to improve the experience for translators, I could either setup my own POOTLE server that understands my file formats (as no webservice would), add additional stages to importing and exporting the translation from that service, or find another way to solicit contributions. The first option could get expensive (unless I'm already using the server to experiment with other stuff), the second likely won't get done regularly enough even when automated. As for the latter Syncthing looks like the most suited technology as it allows registered others to edit my files without adding load to a central server. However it would still benefit hugely from that central server as that would ensure smoother registration and greater reliability. 
+
+Ideally I could use WebRTC to avoid requiring an installation of software, but WebKit's slow to implement it. 
