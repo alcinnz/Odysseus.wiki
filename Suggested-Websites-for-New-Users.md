@@ -6,7 +6,7 @@ This wiki page is here to start consolidating a list of sites to populate our ne
 * [Oddysseus's translations wiki] - Please help?
 * DRM free music and video?
 * News?
-* http://en.wikipedia.org/ - Reference site. 
+* http://wikipedia.org/ - Reference site. 
 * https://www.kickstarter.com/ - They could get all the help they can get.
 * https://www.indiegogo.com/
 
