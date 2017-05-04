@@ -4,8 +4,13 @@ This wiki page is here to start consolidating a list of sites to populate our ne
 * http://openstreetmaps.org/ - Crowdsourced maps frequently integrated into Linux desktops, including elementary via it's calendar.
 * http://duckduckgo.com/ - Our suggested general purpose search engine. 
 * [Oddysseus's translations wiki] - Please help?
-* DRM free music and video?
-* News?
+* https://www.defectivebydesign.org/guide/audio [include all links on that page] - To use with Noise
+* https://www.defectivebydesign.org/guide/video [include most links on that page] - To use with Audience
+* https://cloud.blender.org/open-projects - Animations created with Blender and Free Software, for use with Audience
+* http://indymedia.org/ - Tracker free news
+* http://decknetwork.net/ [include a selection of member sites] - Tracker free news
+* https://www.theguardian.com/international - International mainstream news
+* https://www.nytimes.com/ - International mainstream news
 * http://wikipedia.org/ - Reference site. 
 * https://www.kickstarter.com/ - They could get all the help they can get.
 * https://www.indiegogo.com/
