@@ -14,6 +14,7 @@ This wiki page is here to start consolidating a list of sites to populate our ne
 * http://wikipedia.org/ - Reference site. 
 * https://www.kickstarter.com/ - They could get all the help they can get.
 * https://www.indiegogo.com/
+* https://lavabit.com/ [when fully launched] - encrypted eMail services
 
 # elementary OS
 * http://blog.elementary.io/ - elementary news
