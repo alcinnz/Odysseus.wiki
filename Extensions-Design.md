@@ -6,7 +6,7 @@ Users would enable these by clicking an icon on the right hand side of the addre
 
 After an extension is installed a toast will show to say so, and possibly include a "Purchase" button.
 
-##Implementation
+==Implementation==
 
 OpenSearch already specifies discovery for search engines, and it is trivial to list all user-script/style URIs on the current page. 
 
