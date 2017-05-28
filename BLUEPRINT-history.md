@@ -33,3 +33,9 @@ When you open a new tab you probably want to go someplace. As such I'll render y
 Furthermore if I need to [get you started](https://elementary.io/docs/human-interface-guidelines#welcome-screen), I'll place some (unpaid for) suggestions in place of places you've visited. 
 
 Hovering over an item will give you controls to keep it on the screen or never show it again. Additionally users will be able to rearrange pinned pages using the left & right arrow keys or [drag & drop](https://github.com/RubaXa/Sortable/blob/master/Sortable.js). 
+
+### Implementation notes
+
+With SQL it should be trivial to query the top visited, pinned, and recommended sites. However the trick with the recommended sites is to gather the metadata and distribute it with the app. 
+
+PhantomJS [can prove handy](http://phantomjs.org/screen-capture.html) here, given we can hand it a curated list of recommended websites. Placing that list on a website (say this wiki) should make it easy for PhantomJS to access and for me to accept and curate suggestions. 
