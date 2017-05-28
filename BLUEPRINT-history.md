@@ -39,3 +39,5 @@ Hovering over an item will give you controls to keep it on the screen or never s
 With SQL it should be trivial to query the top visited, pinned, and recommended sites. However the trick with the recommended sites is to gather the metadata and distribute it with the app. 
 
 PhantomJS [can prove handy](http://phantomjs.org/screen-capture.html) here, given we can hand it a curated list of recommended websites. Placing that list on a website (say this wiki) should make it easy for PhantomJS to access and for me to accept and curate suggestions. 
+
+The images [can](http://www.kokkonen.net/tjko/src/man/jpegoptim.txt) [then](http://optipng.sourceforge.net/) be compressed before a Python script loads them into SQLite database(s). At runtime Oddysseus can ATTACH these databases to it's main user database. 
