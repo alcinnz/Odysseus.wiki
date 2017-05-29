@@ -38,6 +38,6 @@ Hovering over an item will give you controls to keep it on the screen or never s
 
 With SQL it should be trivial to query the top visited, pinned, and recommended sites. However the trick with the recommended sites is to gather the metadata and distribute it with the app. 
 
-PhantomJS [can prove handy](http://phantomjs.org/screen-capture.html) here, given we can hand it a curated list of recommended websites. Placing that list on a website (say this wiki) should make it easy for PhantomJS to access and for me to accept and curate suggestions. Since PhantomJS supports Node.js modules (though that may be buggy), I could use the same modules as elementary.io to compress the screenshots and another module to write the data out to SQLite. (If these modules don't work I can wrap the binary commands myself)
+PhantomJS [can prove handy](http://phantomjs.org/screen-capture.html) here, given we can hand it a curated list of recommended websites. Placing that list on a website (say this wiki) should make it easy for PhantomJS to access and for me to accept and curate suggestions. From within this script I could use the same image optimizers as elementary.io and write data out to an SQLite database by calling into the appropriate binary files. 
 
 Once I have the recommendations in a SQLite database I can ATTACH it to the main database to combine it with the other SQLite queries.
