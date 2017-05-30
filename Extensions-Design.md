@@ -16,6 +16,8 @@ Oddysseus will extract rel="payment" links once an extension is installed, and m
 
 ## Discovery
 
-I am not interested in providing discovery for search engines, content blockers, or user- scripts/styles. However if someone will offer to make a site providing this, I will (within reason) nominate it as being official and recommend it from otherwise empty topsites pages. Anything more than that could overcomplicate Oddysseus's UI. 
+I am not interested in providing discovery for search content blockers or user- scripts/styles. However if someone will offer to make a site providing this, I will (within reason) nominate it as being official and recommend it from otherwise empty topsites pages. Anything more than that could overcomplicate Oddysseus's UI. 
 
-I am however willing to implement discovery for vocabularies (not that it won't fit in the aforementioned extensions center), which will be based on which free-form tags the user has defined. 
+I am however willing to implement discovery for vocabularies, which will be based on which free-form tags the user has defined. I am also willing to implement discovery for search engines (in the form of a tagcloud), which will then be integrated into Oddysseus as it's sole preinstalled search engine. 
+
+That said it may well make sense for vocabularies and search engines to be listed alongside content blockers, userscripts, and userstyles. So please don't feel constrained if you want to create the extensions discovery site, just it'd probably be a good idea to harvest extensions both from existing sites and ones I might create. 
