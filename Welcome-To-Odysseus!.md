@@ -24,6 +24,8 @@ To get you started, here's some links that work great with elementary OS:
 * [Independant Media Center](https://indymedia.org/en/)
 * [Community Written News](https://wikinews.org/)
 * [The Guardian](https://theguardian.com/)
+* [New York Times](https://nytimes.com/)
+* [BBC News](http://bbc.com/news/)
 
 ---
 
