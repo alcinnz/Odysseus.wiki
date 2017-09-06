@@ -5,7 +5,7 @@ To get you started, here's some links that work great with elementary OS:
 * [End-to-End Encrypted and Private eMail](https://lavabit.com/)
 * [Mozilla's Holiday Calendars](https://www.mozilla.org/en-US/projects/calendar/holidays/)
 * [Public Calendars (iCalShare)](http://icalshare.com/)
-* [elementary OS support](https://elementary.io/support)
+* [elementary OS Support](https://elementary.io/support)
 * [Get Involved with elementary OS](https://elementary.io/get-involved)
 * [elementary's Blog](https://medium.com/elementaryos)
 
