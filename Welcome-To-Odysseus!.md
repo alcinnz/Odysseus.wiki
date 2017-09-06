@@ -21,6 +21,9 @@ To get you started, here's some links that work great with elementary OS:
 * [Free Education Resources](https://wikiversity.org/)
 * [WikiVoyage, The FREE Worldwide Travel Guide](https://wikivoyage.org/)
 
+### News
+* [Independant Media Center](https://indymedia.org/en/)
+
 ---
 
 Feel free to edit this page to add new links or fix broken ones. 
