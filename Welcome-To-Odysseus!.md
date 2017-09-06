@@ -12,7 +12,6 @@ To get you started, here's some links that work great with elementary OS:
 * [Odysseus Support](https://github.com/alcinnz/Odysseus-support)
 * [Beautiful Streetmaps from Those Who Know the Roads Best](https://openstreetmaps.org/) -- These are the same maps seen in [Calendar](https://appcenter.elementary.io/maya-calendar.desktop). 
 * [Freely Usable Images from the People Behind Wikipedia](https://commons.wikimedia.org/)
-* [Community Written News](https://wikinews.org/)
 * [Freely Accessed and Editable Textbooks](https://wikibooks.org/)
 * [Wiktionary, The Free Dictionary](https://wiktionary.org/)
 * [Public Domain Source Texts](https://wikisource.org/)
@@ -23,6 +22,8 @@ To get you started, here's some links that work great with elementary OS:
 
 ### News
 * [Independant Media Center](https://indymedia.org/en/)
+* [Community Written News](https://wikinews.org/)
+* [The Guardian](https://theguardian.com/)
 
 ---
 
