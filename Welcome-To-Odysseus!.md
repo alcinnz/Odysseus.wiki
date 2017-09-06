@@ -10,6 +10,16 @@ To get you started, here's some links that work great with elementary OS:
 * [elementary's Blog](https://medium.com/elementaryos)
 * [Odysseus's Blog](https://alcinnz.github.io/Odysseus/)
 * [Odysseus Support](https://github.com/alcinnz/Odysseus-support)
+* [Beautiful Streetmaps from Those Who Know the Roads Best](https://openstreetmaps.org/) -- These are the same maps seen in [Calendar](https://appcenter.elementary.io/maya-calendar.desktop). 
+* [Freely Usable Images from the People Behind Wikipedia](https://commons.wikimedia.org/)
+* [Community Written News](https://wikinews.org/)
+* [Freely Accessed and Editable Textbooks](https://wikibooks.org/)
+* [Wiktionary, The Free Dictionary](https://wiktionary.org/)
+* [Public Domain Source Texts](https://wikisource.org/)
+* [WikiQuote, The Free Quote Compendium](https://wikiquote.org/)
+* [WikiSpecies, The Free Species Directory](https://species.wikimedia.org/)
+* [Free Education Resources](https://wikiversity.org/)
+* [WikiVoyage, The FREE Worldwide Travel Guide](https://wikivoyage.org/)
 
 ---
 
