@@ -8,6 +8,8 @@ To get you started, here's some links that work great with elementary OS:
 * [elementary OS Support](https://elementary.io/support)
 * [Get Involved with elementary OS](https://elementary.io/get-involved)
 * [elementary's Blog](https://medium.com/elementaryos)
+* [Odysseus's Blog](https://alcinnz.github.io/Odysseus/)
+* [Odysseus Support](https://github.com/alcinnz/Odysseus-support)
 
 ---
 
