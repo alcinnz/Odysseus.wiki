@@ -5,3 +5,13 @@ To get you started, here's some links that work great with elementary OS:
 ---
 
 Feel free to edit this page to add new links or fix broken ones. 
+
+Any sites linked to from here should:
+1. Be of broad general interest
+2. Works well with elementary apps, predominantly those builtin
+3. Be DRM and plugin free
+4. Not be so well known that almost everyone would already know it before we suggest it
+5. Show strong respect for reader/user privacy [NICE-TO-HAVE]
+6. Not show political biases not inherent to the above. However this list shouldn't be used to promote intolerance or the denial of the scientific consensus on issues like smoking and climate change (this has to be said, as there's bound to be someone who views this as a political bias). 
+
+Please justify any links you add in the edit message. This will help your change stick around. 
