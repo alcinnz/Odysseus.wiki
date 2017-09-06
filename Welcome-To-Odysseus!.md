@@ -2,7 +2,8 @@ Thanks for choosing to use Odysseus for your web browsing needs!
 
 To get you started, here's some links that work great with elementary OS:
 
-* [End-to-End Encrypted eMail](https://lavabit.com/)
+* [End-to-End Encrypted and Private eMail](https://lavabit.com/)
+* 
 
 ---
 
