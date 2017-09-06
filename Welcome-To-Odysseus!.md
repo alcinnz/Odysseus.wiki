@@ -2,6 +2,8 @@ Thanks for choosing to use Odysseus for your web browsing needs!
 
 To get you started, here's some links that work great with elementary OS:
 
+* [End-to-End Encrypted eMail](https://lavabit.com/)
+
 ---
 
 Feel free to edit this page to add new links or fix broken ones. 
@@ -12,6 +14,7 @@ Any sites linked to from here should:
 3. Be DRM and plugin free
 4. Not be so well known that almost everyone would already know it before we suggest it
 5. Show strong respect for reader/user privacy [NICE-TO-HAVE]
-6. Not show political biases not inherent to the above. However this list shouldn't be used to promote intolerance or the denial of the scientific consensus on issues like smoking and climate change (this has to be said, as there's bound to be someone who views this as a political bias). 
+6. Not show political biases not inherent to the above. However this list shouldn't be used to promote intolerance or the denial of the scientific consensus on issues like smoking and climate change (this has to be said, as there's bound to be someone who views this as a political bias).
+7. HTTPS links are preferred where possible.
 
 Please justify any links you add in the edit message. This will help your change stick around. 
