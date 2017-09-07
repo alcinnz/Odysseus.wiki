@@ -30,7 +30,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Podcast Library](http://www.miroguide.com/)
 * [Movie Downloads for Purchase](https://vimeo.com/ondemand)
 * [Movie Torrents for Gratis or Purchase](http://vodo.net/)
-* [Online Video Series Subscriptions](https://www.vhx.tv/clients#showcase)
+* [Online Video Series Subscriptions](https://www.vhx.tv/sell#sell-publishers)
 * [Comedic Video Downloads for Purchase](https://www.gofasterstripe.com/cgi-bin/website.cgi?page=downloads)
 * [Mr. Universe (Jim Gaffigan Comedy)](http://www.jimgaffigan.com/purchase/mr-universe)
 * [Louis CK Standup Comedy Downloads for Purchase](https://louisck.net/)
