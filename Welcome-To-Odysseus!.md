@@ -37,6 +37,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Freely Accessed and Editable Textbooks](https://wikibooks.org/)
 * [100% Free, Personalized Learning for Every Student](https://ck12.org/)
 * [Take the world's best courses, online](https://coursera.org/)
+* [Gratis Online Courses](https://edx.org/)
 
 ---
 
