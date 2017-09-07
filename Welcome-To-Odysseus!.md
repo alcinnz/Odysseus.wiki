@@ -46,6 +46,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Wide Range of Free Music](https://jamendo.com/)
 * [Gratis/Free Electronic Groves](https://kahvi.org/)
 * [Gratis/Free Music Downloads](https://sonicsquirrel.net/)
+* [7Digital Online Music Store](https://7digital.com/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
