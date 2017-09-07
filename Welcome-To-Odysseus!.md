@@ -36,6 +36,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Louis CK Standup Comedy Downloads for Purchase](https://louisck.net/)
 * [DRM-Free Videos, mostly video game related](http://lobostv.lobocast.org.es/index.html)
 * [Crowdfund DRM-Free Music](http://artistshare.com/v4/)
+* [Crowdfund and Purchase DRM-Free Music](https://www.pledgemusic.com/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
