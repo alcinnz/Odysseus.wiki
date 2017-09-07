@@ -43,6 +43,8 @@ To get you started, here's some links that work great with elementary OS:
 * [Remix Gratis/Free Music](https://ccmixter.org/)
 * [Independant Online Music Store](https://store.cdbaby.com/)
 * [Free French Music](https://dogmazic.net/)
+* [Wide Range of Free Music](https://jamendo.com/)
+* [Free Electronic Groves](https://kahvi.org/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
