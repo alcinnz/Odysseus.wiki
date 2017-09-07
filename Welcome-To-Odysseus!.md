@@ -30,6 +30,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Podcast Library](http://www.miroguide.com/)
 * [Movie Downloads for Purchase](https://vimeo.com/ondemand)
 * [Movie Torrents for Gratis or Purchase](http://vodo.net/)
+* [Online Video Series Subscriptions](https://www.vhx.tv/clients#showcase)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
