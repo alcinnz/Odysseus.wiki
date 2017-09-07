@@ -35,6 +35,7 @@ To get you started, here's some links that work great with elementary OS:
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
 * [Free Education Resources](https://wikiversity.org/)
 * [Freely Accessed and Editable Textbooks](https://wikibooks.org/)
+* [100% Free, Personalized Learning for Every Student](https://ck12.org/)
 
 ---
 
