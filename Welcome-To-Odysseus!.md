@@ -40,6 +40,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Gratis Online Courses](https://edx.org/)
 * [Harvard Open Learning Initiative](http://www.extension.harvard.edu/open-learning-initiative)
 * [Learn Anything. For Gratis. For Everyone. Forever.](https://khanacademy.org/)
+* [Carnegie Mellon Open Learning Initiative](https://oli.cmu.edu/)
 
 ---
 
