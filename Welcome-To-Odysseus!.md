@@ -44,7 +44,8 @@ To get you started, here's some links that work great with elementary OS:
 * [Independant Online Music Store](https://store.cdbaby.com/)
 * [Free French Music](https://dogmazic.net/)
 * [Wide Range of Free Music](https://jamendo.com/)
-* [Free Electronic Groves](https://kahvi.org/)
+* [Gratis/Free Electronic Groves](https://kahvi.org/)
+* [Gratis/Free Music Downloads](https://sonicsquirrel.net/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
