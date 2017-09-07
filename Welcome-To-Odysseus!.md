@@ -27,11 +27,14 @@ To get you started, here's some links that work great with elementary OS:
 * [New York Times](https://nytimes.com/)
 * [BBC News](http://bbc.com/news/)
 
-## Media/Entertainment
+### Media/Entertainment
 * [Public Domain Videos](http://archive.org/details/movies)
 * [Podcast Library](http://www.miroguide.com/)
 * [Movie Downloads for Purchase](https://vimeo.com/ondemand)
 * [Movie Torrents for Gratis or Purchase](http://vodo.net/)
+
+### Education
+* [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
 
 ---
 
