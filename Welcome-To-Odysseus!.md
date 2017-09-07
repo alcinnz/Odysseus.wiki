@@ -32,6 +32,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Movie Torrents for Gratis or Purchase](http://vodo.net/)
 * [Online Video Series Subscriptions](https://www.vhx.tv/clients#showcase)
 * [Comedic Video Downloads for Purchase](https://www.gofasterstripe.com/cgi-bin/website.cgi?page=downloads)
+* [Mr. Universe (Jim Gaffigan Comedy)](http://www.jimgaffigan.com/purchase/mr-universe)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
