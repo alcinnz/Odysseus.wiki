@@ -35,6 +35,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Mr. Universe (Jim Gaffigan Comedy)](http://www.jimgaffigan.com/purchase/mr-universe)
 * [Louis CK Standup Comedy Downloads for Purchase](https://louisck.net/)
 * [DRM-Free Videos, mostly video game related](http://lobostv.lobocast.org.es/index.html)
+* [Crowdfund DRM-Free Music](http://artistshare.com/v4/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
