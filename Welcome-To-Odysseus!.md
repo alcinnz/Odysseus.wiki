@@ -42,6 +42,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Buy and Discover DRM-Free Music Directly From the Artists](https://bandcamp.com/)
 * [Remix Gratis/Free Music](https://ccmixter.org/)
 * [Independant Online Music Store](https://store.cdbaby.com/)
+* [Free French Music](https://dogmazic.net/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
