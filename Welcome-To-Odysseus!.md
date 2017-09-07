@@ -43,6 +43,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Carnegie Mellon Open Learning Initiative](https://oli.cmu.edu/)
 * [Open Yale Courses](http://oyc.yale.edu/)
 * [Lessons Worth Sharing](https://ed.ted.com/)
+* [Accessible, Affordable, Engaging, and Highly Effective Education](https://udacity.com/)
 
 ---
 
