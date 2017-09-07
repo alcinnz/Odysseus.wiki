@@ -30,6 +30,7 @@ To get you started, here's some links that work great with elementary OS:
 ## Media/Entertainment
 * [Public Domain Videos](http://archive.org/details/movies)
 * [Podcast Library](http://www.miroguide.com/)
+* [Movie Downloads for Purchase](https://vimeo.com/ondemand)
 
 ---
 
