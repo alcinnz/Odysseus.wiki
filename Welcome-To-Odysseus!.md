@@ -27,6 +27,9 @@ To get you started, here's some links that work great with elementary OS:
 * [New York Times](https://nytimes.com/)
 * [BBC News](http://bbc.com/news/)
 
+## Media/Entertainment
+* [Public Domain Videos](http://archive.org/details/movies)
+
 ---
 
 Feel free to edit this page to add new links or fix broken ones. 
