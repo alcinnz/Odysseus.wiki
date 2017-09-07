@@ -41,6 +41,7 @@ To get you started, here's some links that work great with elementary OS:
 * [Public Domain Music and Audio](https://archive.org/details/audio)
 * [Buy and Discover DRM-Free Music Directly From the Artists](https://bandcamp.com/)
 * [Remix Gratis/Free Music](https://ccmixter.org/)
+* [Independant Online Music Store](https://store.cdbaby.com/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
