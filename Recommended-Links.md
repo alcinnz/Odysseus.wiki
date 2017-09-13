@@ -74,6 +74,16 @@ It is desirable to great users to Odysseus with some great links, so they can im
 * [Public Domain eBooks](http://retroread.com/)
 * [Free Text (e)Books](https://smart.study/blog/1000-open-textbooks-and-learning-resources-for-all-subjects/)
 * [Hand-picked public domain eBooks](https://www.epubbooks.com/)
+* [eBook store](https://alliterationink.com/)
+* [eBook store... because you can never have too many ebooks](http://bookviewcafe.com/bookstore/)
+* [Chicago Shorts](http://press.uchicago.edu/ucp/books/series/CHISH.html)
+* [Small eBook store](http://www.closed-circle.net/)
+* [eBooks for people who think](http://esspc-ebooks.com/)
+* [eBooks and PDFs from Baen publishing](http://ebooks.thefifthimperium.com/)
+* [The Humble Book Bundle](https://www.humblebundle.com/books)
+* [eBooks from the US government](https://bookstore.gpo.gov/ebooks)
+* [eBooks that don't weigh you down](https://weightlessbooks.com/)
+* [The Free online bookstore](https://openlibra.com/en/)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
