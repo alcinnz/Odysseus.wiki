@@ -84,6 +84,8 @@ It is desirable to great users to Odysseus with some great links, so they can im
 * [eBooks from the US government](https://bookstore.gpo.gov/ebooks)
 * [eBooks that don't weigh you down](https://weightlessbooks.com/)
 * [The Free online bookstore](https://openlibra.com/en/)
+* TODO: Have a page of links to self-published eBooks (see https://www.defectivebydesign.org/guide/ebooks sections Individual Authors and Books, Graphic Novels and Comic Books, Journals and Magazines)
+* TODO: Have a page of links to educational materials (see above link but section Reference and Educational Materials; see Education section below)
 
 ### Education
 * [DRM-Free Online Courses From Top Universities](http://academicearth.org/)
