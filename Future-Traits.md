@@ -38,7 +38,7 @@ It'd be interesting to add more privacy related extensions.
 ## Bookmarks
 
 * viewer **pDU**
-* search **Da**
+* search **DA**
 * vocabularies **niD**
 * sharing **DpI**
 
