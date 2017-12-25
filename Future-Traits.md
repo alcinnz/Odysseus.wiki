@@ -22,13 +22,18 @@ How might desirable Odysseus features be implemented in terms of self-contained 
 * userscripts/styles **inWD**
 * app install **Ups**
 * tracker blocking **inWD**
+* share/transform links **inDaU**
+* permalinks **IaU**
+* web credentials **nWD**
+
+It'd be interesting to add more privacy related extensions.
 
 ## History
 
 * viewer **pDn**
 * revisit **Da**
 * search **nDA**
-* topsites **DpU I**
+* topsites **DpU**, **I** for personalized suggestions
 
 ## Bookmarks
 
@@ -55,3 +60,13 @@ How might desirable Odysseus features be implemented in terms of self-contained 
 * error messages **np**
 * persistance **nD**
 * viewsource **npU**
+
+# Extension mechanisms for WebDevs
+
+* userscripts
+* userstyles
+* WebKit content blockers
+* SKOS
+* OpenSearch
+* "Dynamic links" (categorized as search, share, and related)
+* web feeds (handed to third party apps)
