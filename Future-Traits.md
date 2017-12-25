@@ -17,7 +17,7 @@ How might desirable Odysseus features be implemented in terms of self-contained 
 # Traits
 
 * page security status **Wi p?**
-* web feeds **is** -- need to discuss a DBus standard for this.
+* web feeds **nis** -- need to discuss a DBus standard for this.
 * deduplicate **aD**
 * userscripts/styles **inWD**
 * app install **Ups**
