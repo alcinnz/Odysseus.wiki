@@ -25,6 +25,7 @@ How might desirable Odysseus features be implemented in terms of self-contained 
 * share/transform links **inDaU**
 * permalinks **IaU**
 * web credentials **nWD**
+* reader mode **in** - plenty of logic
 
 It'd be interesting to add more privacy related extensions.
 
