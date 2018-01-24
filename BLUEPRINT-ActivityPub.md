@@ -15,3 +15,9 @@ To install share-links, RSS/Atom feeds, search engines, user-scripts/styles, Web
 Clicking this button (or any "follow" links on the page) will either initiate the following process immediately, or bring up a menu of your different accounts which will then initiate the follow when clicked. The best way to detect these "follow" links is currently under investigation. 
 
 Furthermore once you've "followed" an ActivityPub actor, the follow icon will turn blue. 
+
+--
+
+## Acknowledgements
+
+Thanks to @drequivalent@mastodonsocial.ru on Mastodon for suggesting the idea of a browser plugin which does this sort of work, and for discussing these ideas with me. 
