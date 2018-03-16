@@ -25,5 +25,6 @@ For a complete feature list, see https://alcinnz.github.io/Odysseus/.
 * Want to [help make Odysseus more awesome](https://github.com/alcinnz/Odysseus-support/wiki/Get-Involved!)?
 * Don't know where to go? Here's some [recommendations](https://alcinnz.github.io/Odysseus-recommendations/)
 * Is the history search not powerful enough for you? I [doubt it].
+* Got questions? Have them [answered](https://alcinnz.github.io/Odysseus-support/).
 * Designed and coded with <3 by Adrian Cochrane in NZ.
 * [blank footer]
