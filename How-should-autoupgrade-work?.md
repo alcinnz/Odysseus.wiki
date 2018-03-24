@@ -1,0 +1,5 @@
+Autoupgrade is a vital for keeping what Odysseus will have for extensions compatible with the network services they relay on. Sure this could be seen as a universal backdoor, but by keeping it declarative and non-programmable concerned surfers can still see any potential backdoors in it's code.
+
+To implement this at it's most basic we can wrap a session with a [cache](https://valadoc.org/libsoup-2.4/Soup.Cache.html) with [infinite storage](https://valadoc.org/glib-2.0/uint.MAX.html). For more efficiency for larger files, [GGit](https://valadoc.org/ggit-1.0/Ggit.html) can be useful.
+
+For more complex cases where we decode the data and hand it WebKit, we can drop down to the libsoup [message level](https://valadoc.org/libsoup-2.4/Soup.Message.html) in order to capture the caching headers and [queue up](https://valadoc.org/glib-2.0/GLib.Timeout.html) a redownload/reparse.
