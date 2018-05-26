@@ -58,6 +58,28 @@ Checks if any of the *variables* have changed since the last time this code was 
 
 Evaluates if there are no changes.
 
+## {% query *[limit]* %}
+
+Evaluates the SQL queries given by the contained template until `{% each-row %}`, `{% empty %}`, `{% except %}`, or `{% endquery %}`, and fetches *limit* rows of them combined. If *limit* is not specified, all rows will be fetched. Any embedded variable values will be passed to the query as strings and do not require quoting.
+
+For performance and correctness, the valid tags within this subtemplate are a lot more limited. Specifically you can only use variables, `{% trans %}`, `{% with %}`, and anything defined via `{% macro %}`.
+
+SQL syntax errors are reported the same way as Prosody syntax errors, and any runtime errors renders as a red level-1 heading with an error icon.
+
+### {% each-row %}
+
+Runs the contained template until `{% empty %}` or `{% endquery %}` for each fetched row, exposing all columns of that row as variables. 
+
+### {% empty %}
+
+Evaluates the contained template until `{% endquery %}` in the event that none of the queries yield any results.
+
+### {% except %}
+
+Evaluates the SQL queries given by the contained template until `{% each-row %}`, `{% empty %}`, or `{% endquery %}` for each row fetched by the outer `{% query %}`. If any of these queries give no results, ignore that fetched row and do not count it.
+
+The columns of the fetched row are exposed to the subtemplate as variables, and the same rules that apply to `{% query %}`'s subtemplate also applies here.
+
 ## {% random %}
 
 Parses all subtemplates seperated by `{% alt %}` until `{% endrandom %}`, and upon evaluation chooses a random one of those to render in it's place.
