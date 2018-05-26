@@ -8,10 +8,10 @@ Sets the autoescaping mode. *mode* may be one of 'off', 'html', 'js-string', 'cs
 Outputs all variables accessible at this point in the template as a &lt;dl&gt; list. Intended for debugging purposes, not production.
 
 ## {% fetch %}
-Evaluates the contained template until {% each %} to obtain a whitespace seperated list of HTTP or HTTPS URLs to download concurrently. Template rendering resumes after {% endfetch %} once all URLs have been downloaded.
+Evaluates the contained template until `{% each %}` to obtain a whitespace seperated list of HTTP or HTTPS URLs to download concurrently. Template rendering resumes after `{% endfetch %}` once all URLs have been downloaded.
 
 ### {% each as *name* %}
-For each HTTP response obtained from fetch, each renders it's contained template until {% endfetch %} with the parsed response stored in *name*.
+For each HTTP response obtained from fetch, each renders it's contained template until `{% endfetch %}` with the parsed response stored in *name*.
 
 The response is parsed as TSV or JSON (XML support is planned) according to the MIMEtype given by the server. If that MIMEtype is absent, it will be inferred.
 
