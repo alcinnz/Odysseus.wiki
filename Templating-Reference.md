@@ -70,10 +70,6 @@ As per [Django](https://docs.djangoproject.com/en/1.10/ref/templates/builtins/#t
 
 Translates the contained template until `{% endtrans %}` (or `{% plural %}`), possibly using the additional variables specified in the tag. It is courtious to avoid markup and templating where possible within the the body of a trans tag. A preceding comment within this template will be split out specially for translators. 
 
-### {% plural %}
-
-Evaluates (in English) if the `count` variable indicates the plural form should be used. 
-
 ## {% verbatim %}
 
 Outputs the contained text until `{% endverbatim %}` without evaluating any templating.
