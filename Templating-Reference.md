@@ -80,19 +80,22 @@ Evaluates the contained template using the given additional variables.
 
 Where not documented, these should be self-describing. If they're not, please document them here.
 
-## |add
+## |add:*y*
 ## |capfirst
-## |cut
-## |date
-## |default
+## |cut:*toremove*
+## |date:*fmt?*
+## |default:*fallbackvalue*
 ## |escape
 ## |filesize
 ## |first
-## |force-escape
-## |join
+## |force-escape:*mode*
+
+*mode* is as-per {% autoescape *mode* %}.
+
+## |join:*deliminator*
 ## |last
 ## |length
-## |lengthis
+## |lengthis:*expected*
 ## |lower
 ## |safe
 ## |title
