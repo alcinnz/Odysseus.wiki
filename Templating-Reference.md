@@ -81,6 +81,10 @@ Evaluates the contained template using the given additional variables.
 Where not documented, these should be self-describing. If they're not, please document them here.
 
 ## |add:*y*
+## |alloc:*range*
+
+Assuming the value being filtered is a number that's kept as small as possible, maps it uniquely to another number evenly dispersed betwen 0 & *range*. Commonly used in combination with CSS hsl() colors.
+
 ## |capfirst
 ## |cut:*toremove*
 ## |date:*fmt?*
