@@ -58,10 +58,6 @@ Checks if any of the *variables* have changed since the last time this code was 
 
 Evaluates if there are no changes.
 
-## {% now "*format*" %}
-
-Outputs the time, formatted as per *format*. See [Vala's documentation](https://valadoc.org/glib-2.0/GLib.DateTime.format.html) for how to write format strings.
-
 ## {% templatetag *type* %}
 
 As per [Django](https://docs.djangoproject.com/en/1.10/ref/templates/builtins/#templatetag).
