@@ -58,6 +58,10 @@ Checks if any of the *variables* have changed since the last time this code was 
 
 Evaluates if there are no changes.
 
+## {% random %}
+
+Parses all subtemplates seperated by `{% alt %}` until `{% endrandom %}`, and upon evaluation chooses a random one of those to render in it's place.
+
 ## {% templatetag *type* %}
 
 As per [Django](https://docs.djangoproject.com/en/1.10/ref/templates/builtins/#templatetag).
