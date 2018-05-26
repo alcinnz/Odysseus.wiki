@@ -38,9 +38,9 @@ In order of precedance (lowest binding to highest binding):
 * `or`
 * `and`
 * `not` (prefix)
-* `<`, `>`, `<=`, `>=`, `==`, `!=`, `in`
+* `<`, `>`, `<=`, `>=`, `==`, `!=`
 
-Any operator may be prefixed with not to negate it (only really useful for `in`).
+Any operator may be prefixed with not to negate it.
 
 ### {% else %}
 
