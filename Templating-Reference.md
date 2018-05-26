@@ -68,7 +68,9 @@ As per [Django](https://docs.djangoproject.com/en/1.10/ref/templates/builtins/#t
 
 ## {% trans [[*name*=]*variable*]... %}
 
-Translates the contained template until `{% endtrans %}` (or `{% plural %}`), possibly using the additional variables specified in the tag. It is courtious to avoid markup and templating where possible within the the body of a trans tag. A preceding comment within this template will be split out specially for translators. 
+Translates the contained template until `{% endtrans %}` (or `{% plural %}`), possibly using the additional variables specified in the tag. It is courtious to avoid markup and templating where possible within the the body of a trans tag. 
+
+A preceding comment within this subtemplate may be split out specially by localization UIs. 
 
 ## {% verbatim %}
 
