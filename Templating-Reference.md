@@ -2,7 +2,10 @@ For syntax, refer to [Django's documentation](https://docs.djangoproject.com/en/
 
 ## {% autoescape *mode* %}
 
-Sets the autoescaping mode. *mode* may be one of 'off', 'html', 'js-string', 'csv', or to restore the previous mode 'end'. 
+Sets the autoescaping mode. *mode* may be one of 'off', 'html', 'js-string', 'csv', or to restore the previous mode 'end'.
+
+## {% debug %}
+Outputs all variables accessible at this point in the template as a &lt;dl&gt; list. Intended for debugging purposes, not production.
 
 ## {% filter *filters* %}
 
