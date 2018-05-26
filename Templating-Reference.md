@@ -72,10 +72,6 @@ Translates the contained template until `{% endtrans %}` (or `{% plural %}`), po
 
 A preceding comment within this subtemplate may be split out specially by localization UIs. 
 
-## {% verbatim %}
-
-Outputs the contained text until `{% endverbatim %}` without evaluating any templating.
-
 ## {% with %}
 
 Evaluates the contained template using the given additional variables. 
