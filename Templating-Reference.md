@@ -19,10 +19,6 @@ The response is parsed as TSV or JSON (XML support is planned) according to the 
 
 Applies *filters* to the contained template until `{% endfilter %}`. *filters* uses templating syntax, without the variable path or the preceding `|`. 
 
-## {% firstof *variables...* %}
-
-Finds the first value of *variables...* that is truthy.
-
 ## {% for [*key*] *value* in *variable* %}
 
 Evaluates the contained template until `{% endfor %}` (or `{% empty %}`) for each item contained in *variable*. Each time it assigns the item to *value* (which must be a global name), and the corrosponding key to *key*.
