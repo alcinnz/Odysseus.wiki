@@ -58,6 +58,10 @@ Checks if any of the *variables* have changed since the last time this code was 
 
 Evaluates if there are no changes.
 
+## {% macro *...* %}
+
+Defines a new tag which takes `[*key*=]*value*...` arguments and applies those variables to the `{% macro %}`'s contained template until `{% endmacro %}`. The arguments to `{% macro %}` are actually meaningless, but they can be used to document expected arguments for the newly defined tags.
+
 ## {% query *[limit]* %}
 
 Evaluates the SQL queries given by the contained template until `{% each-row %}`, `{% empty %}`, `{% except %}`, or `{% endquery %}`, and fetches *limit* rows of them combined. If *limit* is not specified, all rows will be fetched. Any embedded variable values will be passed to the query as strings and do not require quoting.
@@ -94,7 +98,7 @@ Translates the contained template until `{% endtrans %}` (or `{% plural %}`), po
 
 A preceding comment within this subtemplate may be split out specially by localization UIs. 
 
-## {% with %}
+## {% with [*key*=]*var*... %}
 
 Evaluates the contained template using the given additional variables. 
 
