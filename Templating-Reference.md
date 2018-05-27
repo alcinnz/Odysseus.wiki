@@ -2,7 +2,7 @@ For syntax, refer to [Django's documentation](https://docs.djangoproject.com/en/
 
 ## {% autoescape *mode* %}
 
-Sets the autoescaping mode. *mode* may be one of 'off', 'html', 'js-string', 'csv', 'uri'/'url' or to restore the previous mode 'end'.
+Sets the autoescaping mode. *mode* may be one of 'off', 'html', 'html-lines', 'js-string', 'csv', 'uri'/'url' or to restore the previous mode 'end'.
 
 ## {% debug %}
 Outputs all variables accessible at this point in the template as a &lt;dl&gt; list. Intended for debugging purposes, not production.
@@ -13,7 +13,7 @@ Evaluates the contained template until `{% each %}` to obtain a whitespace seper
 ### {% each as *name* %}
 For each HTTP response obtained from fetch, each renders it's contained template until `{% endfetch %}` with the parsed response stored in *name*.
 
-The response is parsed as TSV or JSON (XML support is planned) according to the MIMEtype given by the server. If that MIMEtype is absent, it will be inferred.
+The response is parsed as <span style="cursor: help; border-bottom: dotted;" title="Exposed as a 2D list">TSV</span> or JSON (XML support is planned) according to the MIMEtype given by the server. If that MIMEtype is absent, it will be inferred.
 
 ## {% filter *filters* %}
 
@@ -58,9 +58,9 @@ Checks if any of the *variables* have changed since the last time this code was 
 
 Evaluates if there are no changes.
 
-## {% macro *...* %}
+## {% macro *name* *...* %}
 
-Defines a new tag which takes `[*key*=]*value*...` arguments and applies those variables to the `{% macro %}`'s contained template until `{% endmacro %}`. The arguments to `{% macro %}` are actually meaningless, but they can be used to document expected arguments for the newly defined tags.
+Defines a new tag identified by *name* which takes `[*key*=]*value*...` arguments and applies those variables to the `{% macro %}`'s contained template until `{% endmacro %}`. The arguments to `{% macro %}` are actually meaningless, but they can be used to document expected arguments for the newly defined tags.
 
 ## {% query *[limit]* %}
 
