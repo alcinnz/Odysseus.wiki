@@ -62,6 +62,8 @@ Evaluates if there are no changes.
 
 Defines a new tag identified by *name* which takes `[*key*=]*value*...` arguments and applies those variables to the `{% macro %}`'s contained template until `{% endmacro %}`. The arguments to `{% macro %}` are actually meaningless, but they can be used to document expected arguments for the newly defined tags.
 
+Only macros defined after this one are not available in the macro's body. And the macro will be evaluated as if the code was fully spelled out where the macro is called, but that only really makes a difference for `{% ifchanged %}`.
+
 ## {% query *[limit]* %}
 
 Evaluates the SQL queries given by the contained template until `{% each-row %}`, `{% empty %}`, `{% except %}`, or `{% endquery %}`, and fetches *limit* rows of them combined. If *limit* is not specified, all rows will be fetched. Any embedded variable values will be passed to the query as strings and do not require quoting.
