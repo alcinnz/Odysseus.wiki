@@ -38,7 +38,8 @@ In order of precedance (lowest binding to highest binding):
 * `or`
 * `and`
 * `not` (prefix)
-* `<`, `>`, `<=`, `>=`, `==`, `!=`
+* `<`, `>`, `<=`, `>=`, `==`/`=`, `!=`
+* `%` (This is mostly useful for localization to select between plural forms)
 
 Any operator may be prefixed with not to negate it.
 
