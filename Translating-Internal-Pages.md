@@ -6,4 +6,4 @@ These files consist of a sequence of "`{% msg %}` English text `{% trans %}` loc
 
 The messages themselves are written using (with some exceptions) HTML combined with the [curly-brace syntax](Templating-Reference) described above. The latter serves as placeholders for the data that will be incorporated into your translation. If you don't know HTML, copying over anything between `<` & `>` or `&` & `;` literally into the translation.
 
-While plurals aren't necessary yet, they can be implemented via some special `{% if %}` syntax.
+While plurals aren't necessary yet, they can be implemented via some special [`{% if %}`](Templating-Reference#-if-condition-) syntax.
