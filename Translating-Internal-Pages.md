@@ -5,3 +5,5 @@ These message catalogues are stored in `data/page-l10n/` under their language co
 These files consist of a sequence of "`{% msg %}` English text `{% trans %}` localized text `{% endmsg %}`" constructs, and all messages that needs to be translated are maintained in `/data/page-l10n/Odysseus` using the same format.
 
 The messages themselves are written using (with some exceptions) HTML combined with the [curly-brace syntax](Templating-Reference) described above. The latter serves as placeholders for the data that will be incorporated into your translation. If you don't know HTML, copying over anything between `<` & `>` or `&` & `;` literally into the translation.
+
+While plurals aren't necessary yet, they can be implemented via some special `{% if %}` syntax.
