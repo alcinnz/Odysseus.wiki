@@ -13,7 +13,7 @@ This datamodel is implemented as a common interface over GLib.Value, Gee.Map, SQ
 
 ## Coercion rules
 To start here's some general rules that are followed accross Prosody:
-* String coercions provide a human readable of any value.
+* String coercions provide a human readable text of any value.
 * Any non-empty value coerces to true, and any empty value coerces to false. This very much follows Python rules.
 * Numbers coerce to a list of numbers from 0 up-to but not incuding that number.
 * Strings coerce to a list (with $*i* keys) of it's characters or it's parsed number.
