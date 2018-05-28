@@ -22,3 +22,4 @@ To start here's some general rules that are followed accross Prosody:
 And for specific sources of input:
 * Database results are generally treated as numbers, unless you ask for it's string.
 * Query parameters coerce to booleans representing their presence, strings representing their first occurance, or lists (with $*i* keys) of all their occurences in the query string. Coercion to numbers follows the rules for collections.
+* `{% fetch %}` naturally parses TSV data to a 2D list. 
