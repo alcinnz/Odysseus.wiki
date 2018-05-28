@@ -10,6 +10,11 @@ Outputs all variables accessible at this point in the template as a &lt;dl&gt; l
 ## {% fetch %}
 Evaluates the contained template until `{% each %}` to obtain a whitespace seperated list of HTTP or HTTPS URLs to download concurrently. Template rendering resumes after `{% endfetch %}` once all URLs have been downloaded.
 
+### {% fetch permacache %}
+Cache the request permanantly following standard caching headers. This is a normal HTTP cache, except nothing ever gets evicted due to lack of storage space.
+
+This is potentially useful for autoupdating "addons" registered in the database as URIs.
+
 ### {% each as *name* %}
 For each HTTP response obtained from fetch, each renders it's contained template until `{% endfetch %}` with the parsed response stored in *name*.
 
@@ -119,6 +124,10 @@ Assuming the value being filtered is a number that's kept as small as possible, 
 ## |date:*fmt?*
 ## |default:*fallbackvalue*
 ## |escape
+## |favicon
+
+Finds the favicon associated with this URI string.
+
 ## |filesize
 ## |first
 ## |force-escape:*mode*
