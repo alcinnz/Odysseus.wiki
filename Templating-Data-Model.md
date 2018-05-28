@@ -2,8 +2,8 @@ While Odysseus's "Prosody" templating language is heavily based on Django's, the
 
 In a sentance Prosody has a dynamic and coercive datamodel with silent errors. Here:
 
-* "Dynamic" means it exposes whatever property fields are given to it by query params, the database, or HTTP requests. This is contrast to the strongly-typed Vala language which requires these attributes to be looked up as methods.
-* "Coercive" means data is implicitly converted to text, iterable key-value mappings, numbers, and booleans according to the needs of the expression it's used in. But unlike JavaScript each type of expression only coerces to a fixed type, so Prosody has none of those pains.
+* "Dynamic" means it exposes whatever property fields are given to it by query params, the database, or HTTP requests. This is contrast to the strongly-typed Vala language which requires these attributes to be accessed via methods.
+* "Coercive" means data is implicitly converted to text, iterable key-value mappings, numbers, or booleans according to the needs of the expression it's used in. But unlike JavaScript each type of expression only coerces to a fixed type, so Prosody has none of those pains.
 * "Silent errors" means that if you lookup a property that doesn't exist or do something else that doesn't make sense, rather than throw an error it will simply yield an "empty" value. This empty value then coerces to an empty string or 0. 
 
 These characteristics combine to make Prosody very resiliant to any input errors, according to Postel's Law. 
