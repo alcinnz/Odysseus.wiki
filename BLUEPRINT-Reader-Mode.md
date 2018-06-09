@@ -43,5 +43,6 @@ If a top candidate is found is found (indicating we can tidy the page up), and i
 * (Unlike Firefox I don't want to remove any forms in the page's content)
 * Remove any embeds/iframes unless they're YouTube or Vimeo videos (ideally I'd translate those into native-ish controls.
 * Remove any footers
+* Remove any scripts & styles, as they'll interfer with the new look.
 
 6. Embed in a new HTML page with a base tag to adjust all URLs.
