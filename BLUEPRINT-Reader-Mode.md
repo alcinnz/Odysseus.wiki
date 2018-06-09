@@ -27,6 +27,9 @@ That is I'll implement it ontop of a SAX-style API rather than a DOM-style API b
 
 If a top candidate is found is found (indicating we can tidy the page up), and it's not the body (indicating the page doesn't need tidying up), show the addressbar icon offering to tidy the page up. In either case I don't want to show it.
 
+### Tidying up forms
+Unlike Firefox, I won't make Reader Mode just for text. It'll also be for nontrivial forms. As such a form would be scored on the basis of every 4 controls are with one point, any less and it'll be excluded.
+
 ## Algorithm for rendering Reader Mode
 1. Handle all `reader-mode:` URIs, stripping the schema off for the URI of the page to render.
 2. Apply the former algorithm to that page in order to find the page's content.
