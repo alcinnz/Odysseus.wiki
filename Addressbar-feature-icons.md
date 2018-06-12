@@ -41,7 +41,7 @@ When Odysseus gains support for user scripts/styles and content blockers, these 
 Status icons will use their own colours beyond these to indicate their relevance. Specifically Lime 300 (#9bdb4d) will indicate successful security status and Strawberry 300 (#ed5353) will indicate any errors.
 
 ## Needed icons
-If anyone wants to help design icons specifically for Odysseus, I'll list out all icons I have plans to use here.
+If anyone wants to help design icons specifically for Odysseus, I'll list out all icons I have plans to use here. At the same time I'm (Adrian Cochrane) linking to the icons I'm currently thinking of using, not that that should prevent anyone from improving upon them.
 
 Status: [HTTPS secure](https://iconmonstr.com/lock-1-svg/), [HTTPS insecure](https://iconmonstr.com/lock-13-svg/), [local/"incognito" security](https://github.com/elementary/icons/blob/master/status/symbolic/view-private-symbolic.svg), [page download failed](https://iconmonstr.com/error-1-svg/)
 
@@ -49,9 +49,9 @@ Actions: [Toggle Reader Mode](https://iconmonstr.com/glasses-3-svg/), install me
 
 Permissions: [notifications](https://iconmonstr.com/speech-bubble-16-svg/), [location](https://iconmonstr.com/location-2-svg/), [camera](https://iconmonstr.com/photo-camera-5-svg/), [microphone](https://iconmonstr.com/microphone-5-svg/), [camera+microphone](https://iconmonstr.com/video-camera-8-svg/)
 
-Addons: [vocabularies](https://iconmonstr.com/tags-thin-svg/) (A.K.A. tag collections), [share link](https://iconmonstr.com/external-link-thin-svg/)*, [search engine](https://iconmonstr.com/search-thin-svg/), federatable search engine, userstyle, [userscript](https://iconmonstr.com/script-2-svg/)*, [content blocker](https://iconmonstr.com/stop-2-svg/)*
+Addons: [vocabularies](https://iconmonstr.com/tags-thin-svg/) (A.K.A. tag collections), [share link](https://iconmonstr.com/external-link-thin-svg/)\*, [search engine](https://iconmonstr.com/search-thin-svg/), federatable search engine, userstyle, [userscript](https://iconmonstr.com/script-2-svg/)\*, [content blocker](https://iconmonstr.com/stop-2-svg/)\*
 
-* I'm not quite happy with the linked icon.
+\* I'm not quite happy with the linked icon.
 
 ## Adrian's roadmap notes
 Browser addons lie further down my personal roadmap. But I plan to implement the rest of them shortly.
