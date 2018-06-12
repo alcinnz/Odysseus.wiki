@@ -43,7 +43,7 @@ Status icons will use their own colours beyond these to indicate their relevance
 ## Needed icons
 If anyone wants to help design icons specifically for Odysseus, I'll list out all icons I have plans to use here. At the same time I'm (Adrian Cochrane) linking to the icons I'm currently thinking of using, not that that should prevent anyone from improving upon them.
 
-Status: [HTTPS secure](https://iconmonstr.com/lock-1-svg/), [HTTPS insecure](https://iconmonstr.com/lock-13-svg/), [local/"incognito" security](https://github.com/elementary/icons/blob/master/status/symbolic/view-private-symbolic.svg), [page download failed](https://iconmonstr.com/error-1-svg/)
+Status: [HTTPS secure](https://iconmonstr.com/lock-1-svg/), [HTTPS insecure](https://iconmonstr.com/lock-13-svg/), [local/"incognito" security](https://github.com/elementary/icons/blob/master/status/symbolic/view-private-symbolic.svg)\*, [page download failed](https://iconmonstr.com/error-1-svg/)
 
 Actions: [Toggle Reader Mode](https://iconmonstr.com/glasses-3-svg/), install media "codec", import bookmarks, [remember password](https://iconmonstr.com/key-9-svg/), [subscribe to webfeed](https://iconmonstr.com/rss-feed-1-svg/) (or is this a plugin?)
 
