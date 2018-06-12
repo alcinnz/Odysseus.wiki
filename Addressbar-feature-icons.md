@@ -43,10 +43,15 @@ Status icons will use their own colours beyond these to indicate their relevance
 ## Needed icons
 If anyone wants to help design icons specifically for Odysseus, I'll list out all icons I have plans to use here.
 
-Status: HTTPS secure, HTTPS insecure, local/"incognito" security, page download failed
-Actions: Toggle Reader Mode, install media "codec", import bookmarks, remember password, subscribe to feed (or is this a plugin?)
-Permissions: notifications, location, camera, microphone, camera+microphone
-Addons: vocabularies (A.K.A. tag collections), share link, search engine, federatable search engine, userstyle, userscript, content blocker
+Status: [HTTPS secure](https://iconmonstr.com/lock-1-svg/), [HTTPS insecure](https://iconmonstr.com/lock-13-svg/), [local/"incognito" security](https://github.com/elementary/icons/blob/master/status/symbolic/view-private-symbolic.svg), [page download failed](https://iconmonstr.com/error-1-svg/)
+
+Actions: [Toggle Reader Mode](https://iconmonstr.com/glasses-3-svg/), install media "codec", import bookmarks, [remember password](https://iconmonstr.com/key-9-svg/), [subscribe to webfeed](https://iconmonstr.com/rss-feed-1-svg/) (or is this a plugin?)
+
+Permissions: [notifications](https://iconmonstr.com/speech-bubble-16-svg/), [location](https://iconmonstr.com/location-2-svg/), [camera](https://iconmonstr.com/photo-camera-5-svg/), [microphone](https://iconmonstr.com/microphone-5-svg/), [camera+microphone](https://iconmonstr.com/video-camera-8-svg/)
+
+Addons: [vocabularies](https://iconmonstr.com/tags-thin-svg/) (A.K.A. tag collections), [share link](https://iconmonstr.com/external-link-thin-svg/)*, [search engine](https://iconmonstr.com/search-thin-svg/), federatable search engine, userstyle, [userscript](https://iconmonstr.com/script-2-svg/)*, [content blocker](https://iconmonstr.com/stop-2-svg/)*
+
+* I'm not quite happy with the linked icon.
 
 ## Adrian's roadmap notes
 Browser addons lie further down my personal roadmap. But I plan to implement the rest of them shortly.
