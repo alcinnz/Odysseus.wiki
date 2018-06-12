@@ -16,7 +16,7 @@ As such I will follow iconmonstr.com's style, and probably source many of my ico
 The style of the icon will classify these page-features to give some indication of what'll happen when the icon is clicked.
 
 ### Browser addons
-Browser addons will be data files, linked to from a webpage, which Odysseus will use to improve your web browsing. **NOTE:** These won't be implemented until after I add bookmark support, as I don't want to implement a seperate addons manager.
+Browser addons will be data files, linked to from a webpage, which Odysseus will use to improve your web browsing.
 
 They'll be represented using thinly outlined icons.
 
@@ -47,3 +47,8 @@ Status: HTTPS secure, HTTPS insecure, local/"incognito" security, page download 
 Actions: Toggle Reader Mode, install media "codec", import bookmarks, remember password, subscribe to feed (or is this a plugin?)
 Permissions: notifications, location, camera, microphone, camera+microphone
 Addons: vocabularies (A.K.A. tag collections), share link, search engine, federatable search engine, userstyle, userscript, content blocker
+
+## Adrian's roadmap notes
+Browser addons lie further down my personal roadmap. But I plan to implement the rest of them shortly.
+
+And in several cases the functionality is already in Odysseus and these icons will simply allow me to communicate more effectively about them.
