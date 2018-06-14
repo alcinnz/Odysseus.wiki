@@ -16,9 +16,9 @@ Very simply what Odysseus has for migrations is a Prosody template that generate
 
 An `odysseus:` URI fetches a file out of `data/pages/` (which are compiled via GResource into the same executable binary), and hands the rendered HTML, etc to WebKit. It's worth noting that the transport used for this has no concept of HTTP error codes, so all errors must be communicated in the page or be let slide.
 
-## gtk-icon: URIs
+## icon: URIs
 
-A `gtk-icon:` URI, given a size and an icon name, responds with the corresponding PNG image from the installed freedesktop.org compatible icon theme. This effectively grants pages access to a superb icon theme (at least on elementary OS) the reader is already familiar with.
+A `icon:` URI, given a size and an icon name, responds with the corresponding PNG image from the installed freedesktop.org compatible icon theme. This effectively grants pages access to a superb icon theme (at least on elementary OS) the reader is already familiar with.
 
 ## Database Update Forms
 
