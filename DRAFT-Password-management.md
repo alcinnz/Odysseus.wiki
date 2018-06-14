@@ -34,7 +34,7 @@ With Odysseus's automatic password generation that is now secure!
 <dt>Why can't I generate a password?</dt>
 <dd>Odysseus will refuse to generate site-specific passwords for weak master passwords. You can judge how secure your password is by how much of the password entry's background is filled in.</dd>
 <dt>What's with the dice button?</dt>
-<dd>It will generate a [secure](https://www.xkcd.com/936/) yet hopefully humorous/memorable password for you by choosing a random 4 of the [top 1000 words](https://store.xkcd.com/pages/thing-explainer-book) in the English language. This is all done entirely on your computer and as such no one else will know this password.</dd>
+<dd>It will generate a [secure](https://www.xkcd.com/936/) yet hopefully humorous/memorable password for you by choosing a random 4 of the [top 1000 words](https://store.xkcd.com/pages/thing-explainer-book) in the English language. This is all done entirely on your computer and as such no one else will see this password.</dd>
 <dd>Or you could simply use the password for your user account Odysseus is running in.</dd>
 <dt>What's with those coloured icons?</dt>
 <dd>These are the same icons LessPass will show beside it's master password entry, and they help you spot when you've made a mistake entering that password.</dd>
