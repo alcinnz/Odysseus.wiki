@@ -1,8 +1,8 @@
 Autoupgrade is a vital for keeping what Odysseus will have for extensions compatible with the network services they relay on. Sure this could be seen as a universal backdoor, but by keeping it declarative and non-programmable concerned surfers can still see any potential backdoors in it's code.
 
-To implement this at it's most basic we can wrap a session with a [cache](https://valadoc.org/libsoup-2.4/Soup.Cache.html) with [infinite storage](https://valadoc.org/glib-2.0/uint.MAX.html). For more efficiency for larger files, [GGit](https://valadoc.org/ggit-1.0/Ggit.html) can be useful. This'll probably require a higher level wrapper that can fetch particular files from a Git repository.
+To implement this at it's most basic we can wrap a session with a [cache](https://valadoc.org/libsoup-2.4/Soup.Cache.html) with [infinite storage](https://valadoc.org/glib-2.0/uint.MAX.html). These downloads will be done after first load (or lazily later) and after that once every 24 hours. When an addon is deregistered, a fake response will be generated to clear it from the permacache, and when one is added it will be downloaded into this cache and activated.
 
-To download a git file using GGit:
+For more efficiency for larger files, [GGit](https://valadoc.org/ggit-1.0/Ggit.html) can be useful. This'll probably require a higher level wrapper that can fetch particular files from a Git repository. To do this:
 
 1. Clone or CD into the [repo](https://valadoc.org/ggit-1.0/Ggit.Repository.html)
 2. [Fetch](https://valadoc.org/ggit-1.0/Ggit.Remote.download.html) the [remote](https://valadoc.org/ggit-1.0/Ggit.Repository.lookup_remote.html) master (or other branch).
@@ -14,10 +14,6 @@ To download a git file using GGit:
 8. Finally [read](https://valadoc.org/ggit-1.0/Ggit.Blob.get_raw_content.html) the file's contents!
 
 While that'll take some effort, it may be worth it to some services (like [Better](https://better.fyi/)) to be able to send us just the changes since last time.
-
----
-
-For more complex cases where we decode the data and hand it WebKit, we can drop down to the libsoup [message level](https://valadoc.org/libsoup-2.4/Soup.Message.html) in order to capture the [caching headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires) and [queue up](https://valadoc.org/glib-2.0/GLib.Timeout.html) a redownload/reparse.
 
 ## Privacy Measures
 In the short-term I'll just download recommendation databases once and never update them, whilst hosting them on GitHub. Considering that these'll just be used in the short-term to fill out the topsites this'll be a good compromise for the sake of privacy. If they want more up-to-date info they can visit the website.
