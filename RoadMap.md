@@ -27,3 +27,4 @@ No dates are promised.
 * Personalized recommendations (based on external links present on visited pages)
 * WebKit Content blockers
 * Userscripts/Userstyles
+* Configurable homepages
