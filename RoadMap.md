@@ -8,8 +8,8 @@ No dates are promised.
     2. Render webfeeds non-technically [DONE]
     3. (Un)subscribing to webfeeds via third-party apps
 
-2. Reader mode
-3. Present HTTPS certificates [IN-PROGRESS]
+2. Present HTTPS certificates [IN-PROGRESS]
+3. Reader mode
 4. Bookmarks
     1. Save links to "bookmarks" page
     2. Tagging
