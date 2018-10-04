@@ -16,6 +16,14 @@ No dates are promised.
     3. Autotag based on page metadata
     4. Tag normalization through SKOS "vocabularies"
     5. Link sharing
+    6. Bookmark sharing
 5. Configurable search
     1. "Monolithic" search engines
     2. Federated search
+
+## Other planned features
+
+* Reading list
+* Personalized recommendations (based on external links present on visited pages)
+* WebKit Content blockers
+* Userscripts/Userstyles
